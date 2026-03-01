@@ -1,0 +1,5 @@
+.env
+temp.json
+sales_sync.json
+SETUP.md
+main_local.py
