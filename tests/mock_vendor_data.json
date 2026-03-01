@@ -1,0 +1,63 @@
+{
+  "current_sales": [
+    {
+      "Inv No": "MOCK-CUR-101",
+      "Inv Date": "03/01",
+      "Inv Type": "Sale",
+      "Item No": "MUG-001",
+      "Item Description": "Mock Current Mug",
+      "Pay Type": "Cash",
+      "Qty": "1",
+      "Retail Price": "20.00",
+      "Selling Price": "20.00",
+      "Cr. Fees": "0.00",
+      "Comm. Fees": "4.00",
+      "Net Check": "16.00",
+      "Lay Acct": ""
+    }
+  ],
+  "history": [
+    {
+      "Inv No": "MOCK-HIST-999",
+      "Inv Date": "03/01",
+      "Inv Type": "Sale",
+      "Item No": "MUG-999",
+      "Item Description": "Mock History Mug",
+      "Pay Type": "Visa",
+      "Qty": "1",
+      "Retail Price": "25.00",
+      "Selling Price": "25.00",
+      "Cr. Fees": "0.75",
+      "Comm. Fees": "5.00",
+      "Net Check": "19.25",
+      "Lay Acct": ""
+    },
+    {
+      "Inv No": "MOCK-HIST-999",
+      "Inv Date": "03/01",
+      "Inv Type": "Sale",
+      "Item No": "MUG-999",
+      "Item Description": "Mock History Mug",
+      "Pay Type": "Visa",
+      "Qty": "1",
+      "Retail Price": "25.00",
+      "Selling Price": "25.00",
+      "Cr. Fees": "0.75",
+      "Comm. Fees": "5.00",
+      "Net Check": "19.25",
+      "Lay Acct": ""
+    }
+  ],
+  "settlements": [
+    {
+      "Settle No": "CHECK-555",
+      "Set. Date": "03/01",
+      "Net Check": "35.25"
+    }
+  ],
+  "metadata": {
+    "last_update": "03/01/2026",
+    "est_check": "35.25",
+    "dealer_name": "Muglyz Test Store"
+  }
+}
