@@ -52,6 +52,7 @@ def format_date(date_str):
     except:
         return None
 
+# TODO: write a script to xform the field key to a field name instead of hardcoding this mapping (or use a more flexible schema in the DB)
 def map_vendor_to_db(s):
     """DRY: Maps raw vendor row to DB schema for both Current and History"""
     return {
